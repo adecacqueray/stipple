@@ -2,9 +2,15 @@
 
 [![GitHub Pages](https://img.shields.io/github/deployments/adecacqueray/stipple/github-pages?label=GitHub%20Pages&logo=github)](https://adecacqueray.github.io/stipple/)
 
-Stippling images with dots, mesh and strokes, try it: [adecacqueray.github.io/stipple](https://adecacqueray.github.io/stipple/)
+Stippling images with dots, mesh and strokes, 
 
-- To run localy:
+try it in the browser: 
+
+```text
+[adecacqueray.github.io/stipple](https://adecacqueray.github.io/stipple/)
+```
+
+or run localy:
 
 ```sh
 rustup target add wasm32-unknown-unknown
