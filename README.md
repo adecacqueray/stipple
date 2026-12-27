@@ -7,7 +7,7 @@ Stippling images with dots, mesh and strokes,
 try it in the browser: 
 
 
-[adecacqueray.github.io/stipple](https://adecacqueray.github.io/stipple/)
+[github.io/stipple](https://adecacqueray.github.io/stipple/)
 
 
 or run localy:
