@@ -4,11 +4,11 @@
 
 Stippling images with dots, mesh and strokes
 
-## Live demo:
+- Live demo:
 
 **▶ [adecacqueray.github.io/stipple](https://adecacqueray.github.io/stipple/)**
 
-## To run localy:
+- To run localy:
 
 ```sh
 rustup target add wasm32-unknown-unknown
