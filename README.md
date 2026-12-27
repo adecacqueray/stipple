@@ -6,9 +6,9 @@ Stippling images with dots, mesh and strokes,
 
 try it in the browser: 
 
-```text
+
 [adecacqueray.github.io/stipple](https://adecacqueray.github.io/stipple/)
-```
+
 
 or run localy:
 
