@@ -4,9 +4,7 @@
 
 Stippling images with dots, mesh and strokes
 
-- Live demo:
-
-**▶ [adecacqueray.github.io/stipple](https://adecacqueray.github.io/stipple/)**
+- Live demo: [adecacqueray.github.io/stipple](https://adecacqueray.github.io/stipple/)
 
 - To run localy:
 
