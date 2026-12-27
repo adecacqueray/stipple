@@ -2,7 +2,7 @@
 
 [![GitHub Pages](https://img.shields.io/github/deployments/adecacqueray/stipple/github-pages?label=GitHub%20Pages&logo=github)](https://adecacqueray.github.io/stipple/)
 
-Stippling images with dots, mesh and strokes, runing live at [adecacqueray.github.io/stipple](https://adecacqueray.github.io/stipple/)
+Stippling images with dots, mesh and strokes, try it: [adecacqueray.github.io/stipple](https://adecacqueray.github.io/stipple/)
 
 - To run localy:
 
