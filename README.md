@@ -1,9 +1,8 @@
 # stipple
 
 [![GitHub Pages](https://img.shields.io/github/deployments/adecacqueray/stipple/github-pages?label=GitHub%20Pages&logo=github)](https://adecacqueray.github.io/stipple/)
-[![PyPI](https://img.shields.io/pypi/v/blue-sampler.svg)](https://pypi.org/project/blue-sampler/)
 
-Stippling images with dots using [recursive gaussian blue noise](https://github.com/For-a-few-DPPs-more/Recursive-Gaussian-Blue-Noise).
+Stippling images with dots, mesh and strokes
 
 ## Live demo:
 
@@ -32,6 +31,14 @@ This builds on **Gaussian Blue Noise** by Abdalla G. M. Ahmed, Jing Ren and Pete
 }
 ```
 
-<img src="zebra.png" width="95%" alt="Stippled zebra">
+- Dots:
 
-Sample photo (zebra, default image): [Yathin S Krishnappa](https://commons.wikimedia.org/wiki/File:Equus_quagga_burchellii_-_Etosha,_2014.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), via Wikimedia Commons (resized and stippled).
+<img src="zebra.jpg" width="95%" alt="Stippled zebra">
+
+- Mesh:
+
+<img src="sunset.jpg" width="95%" alt="Stippled zebra">
+
+- Strokes:
+
+<img src="forest.jpg" width="95%" alt="Stippled zebra">
